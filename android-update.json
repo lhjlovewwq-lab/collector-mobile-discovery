@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "org.collector.mobile",
-  "version_code": 222,
-  "version_name": "0.3.212",
-  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.212/Collector-Android-0.3.212.apk",
-  "sha256": "3106684b13ffca4b38104a27542d24de23ef300d914f3918ade62e3476429fd7",
+  "version_code": 223,
+  "version_name": "0.3.213",
+  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.213/Collector-Android-0.3.213.apk",
+  "sha256": "cb71745a785bdb94969b53a2874d2aaef039f37dd57c216fc30bb10691ee990d",
   "size": 2613905,
   "min_android_api": 26,
-  "notes": "修正点开提醒后上翻、到最新和快速返回的问题，改善后台重连、通知交付、搜索、收藏和图片查看。"
+  "notes": "修正安卓点「到最新」时误报离线，恢复最新消息读取。"
 }
