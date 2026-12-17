@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "org.collector.mobile",
-  "version_code": 224,
-  "version_name": "0.3.214",
-  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.214/Collector-Android-0.3.214.apk",
-  "sha256": "c5b1de932e20b904be7d790817e5daa4603828f671a8dd21506229a54a5ed876",
-  "size": 2622097,
+  "version_code": 227,
+  "version_name": "0.3.217",
+  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.217/Collector-Android-0.3.217.apk",
+  "sha256": "b459eb5981e2d56a46740bc415683423067788040026fabc8bbffb38217ff740",
+  "size": 2626193,
   "min_android_api": 26,
-  "notes": "改进首次配对中断后的恢复。更换电脑地址时，验证成功后才切换连接。\n\n保留尚未处理且仍有效的消息提醒，区分部分通知渠道关闭和全部关闭。改进频道和论坛的历史消息读取，避免缩略图保存失败时误报加载成功。"
+  "notes": "隔离长连接心跳的调度，断线后在原连接恢复时回传心跳摘要。频道核对超过五秒后保留已显示内容并自动查询原任务。"
 }
