@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "org.collector.mobile",
-  "version_code": 231,
-  "version_name": "0.3.221",
-  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.221/Collector-Android-0.3.221.apk",
-  "sha256": "de2f6942d964fabada9def739338d240e3079358f112cef5d8ac03a5121a2f7d",
+  "version_code": 232,
+  "version_name": "0.3.222",
+  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.222/Collector-Android-0.3.222.apk",
+  "sha256": "8f117123c880d183078900a7381ad35e5b6a91b18de9ca6d3edfb647a1d10793",
   "size": 2658961,
   "min_android_api": 26,
-  "notes": "通知设置新增频道语音播报，支持仅响铃、仅语音、响铃加语音。Discord 和 Telegram 共用，只读频道名或群名，10 秒内合并同一频道的播报。默认仅响铃，选择语音需手机有离线中文语音包。"
+  "notes": "Telegram 消息定位改进。点通知会跳到对应原文并高亮，从频道列表进入默认显示最新消息。翻看历史时收到新消息会保留阅读位置，点底部提示即可回到最新消息。"
 }
