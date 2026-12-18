@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "org.collector.mobile",
-  "version_code": 232,
-  "version_name": "0.3.222",
-  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.222/Collector-Android-0.3.222.apk",
-  "sha256": "8f117123c880d183078900a7381ad35e5b6a91b18de9ca6d3edfb647a1d10793",
-  "size": 2658961,
+  "version_code": 233,
+  "version_name": "0.3.223",
+  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.223/Collector-Android-0.3.223.apk",
+  "sha256": "cbcb6d4a5983a8e3b891d63b6b28095b070936db4a9038f9407b5b9bdff0e68e",
+  "size": 2663057,
   "min_android_api": 26,
-  "notes": "Telegram 消息定位改进。点通知会跳到对应原文并高亮，从频道列表进入默认显示最新消息。翻看历史时收到新消息会保留阅读位置，点底部提示即可回到最新消息。"
+  "notes": "Telegram 现在会同步电脑端检测到的消息编辑。打开的会话和群列表自动更新，保留原时间和引用，编辑不重复提醒。"
 }
