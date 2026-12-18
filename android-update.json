@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "org.collector.mobile",
-  "version_code": 229,
-  "version_name": "0.3.219",
-  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.219/Collector-Android-0.3.219.apk",
-  "sha256": "3609af872faca1932485b31e6300854a1490efec717d42a4d9b2da5cf34686b2",
+  "version_code": 230,
+  "version_name": "0.3.220",
+  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.220/Collector-Android-0.3.220.apk",
+  "sha256": "830e80911f3da3c43f4e32fd6675411c9e7fed441bc5250bb1e846a54ecaca66",
   "size": 2650769,
   "min_android_api": 26,
-  "notes": "修正频道刷新中断后按钮一直等待的问题。论坛会话过期且电脑明确未接单时，自动续期重试一次。保留 Telegram 功能。"
+  "notes": "夜雨和 Telegram 共用提醒方式，沿用已有设置。可选择跟随提醒规则、弹出并响铃或使用闹钟音量。Telegram 仍可单独关闭提醒。"
 }
