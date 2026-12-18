@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "org.collector.mobile",
-  "version_code": 233,
-  "version_name": "0.3.223",
-  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.223/Collector-Android-0.3.223.apk",
-  "sha256": "cbcb6d4a5983a8e3b891d63b6b28095b070936db4a9038f9407b5b9bdff0e68e",
+  "version_code": 234,
+  "version_name": "0.3.224",
+  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.224/Collector-Android-0.3.224.apk",
+  "sha256": "423b631356d51d0061dca7a4508b679ed5fb5529425f9401105cb8f0316df6b8",
   "size": 2663057,
   "min_android_api": 26,
-  "notes": "Telegram 现在会同步电脑端检测到的消息编辑。打开的会话和群列表自动更新，保留原时间和引用，编辑不重复提醒。"
+  "notes": "改进频道名和群名播报，兼容更多手机的离线中文语音。测试提醒时如果仍无法播报，会显示具体原因和提示编号。"
 }
