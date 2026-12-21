@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "org.collector.mobile",
-  "version_code": 234,
-  "version_name": "0.3.224",
-  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.224/Collector-Android-0.3.224.apk",
-  "sha256": "423b631356d51d0061dca7a4508b679ed5fb5529425f9401105cb8f0316df6b8",
-  "size": 2663057,
+  "version_code": 235,
+  "version_name": "0.3.225",
+  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.225/Collector-Android-0.3.225.apk",
+  "sha256": "adb24337f13822bbbf8dc8c5973c111f06b558996f5c59acdb71ed3c64cb35c1",
+  "size": 2671249,
   "min_android_api": 26,
-  "notes": "改进频道名和群名播报，兼容更多手机的离线中文语音。测试提醒时如果仍无法播报，会显示具体原因和提示编号。"
+  "notes": "Telegram 会话可直接看图，点开可放大、缩放或另存。图片和说明同时显示，加载失败可点图重试。需配合支持图片的电脑接收端。"
 }
