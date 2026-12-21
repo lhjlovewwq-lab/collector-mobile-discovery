@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "org.collector.mobile",
-  "version_code": 235,
-  "version_name": "0.3.225",
-  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.225/Collector-Android-0.3.225.apk",
-  "sha256": "adb24337f13822bbbf8dc8c5973c111f06b558996f5c59acdb71ed3c64cb35c1",
-  "size": 2671249,
+  "version_code": 236,
+  "version_name": "0.3.226",
+  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.226/Collector-Android-0.3.226.apk",
+  "sha256": "e1e88d4cd431b78525964bf4940892769b380954ceef63a01336efc0da9ee64d",
+  "size": 2675345,
   "min_android_api": 26,
-  "notes": "Telegram 会话可直接看图，点开可放大、缩放或另存。图片和说明同时显示，加载失败可点图重试。需配合支持图片的电脑接收端。"
+  "notes": "新增「频道 → 雪球」，可查看配套电脑端同步的公开动态、引用和配图，点开原帖。支持独立提醒开关和频道名播报。同步范围取决于电脑端打开的页面。"
 }
