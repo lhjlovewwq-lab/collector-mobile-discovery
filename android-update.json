@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "org.collector.mobile",
-  "version_code": 235,
-  "version_name": "0.3.225",
-  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.225/Collector-Android-0.3.225.apk",
-  "sha256": "adb24337f13822bbbf8dc8c5973c111f06b558996f5c59acdb71ed3c64cb35c1",
-  "size": 2671249,
+  "version_code": 237,
+  "version_name": "0.3.227",
+  "apk_url": "https://github.com/lhjlovewwq-lab/collector-mobile-discovery/releases/download/android-v0.3.227/Collector-Android-0.3.227.apk",
+  "sha256": "6abc512cefe715ba179357086faf20b6c0ca7d80103a13e84bacfcd1d58e1ebf",
+  "size": 2675345,
   "min_android_api": 26,
-  "notes": "Telegram 会话可直接看图，点开可放大、缩放或另存。图片和说明同时显示，加载失败可点图重试。需配合支持图片的电脑接收端。"
+  "notes": "频道页左上角新增「切换」。有多个 Discord 服务器时，选中哪个就显示哪个的分区和频道，并记住上次选择。Telegram 入口保持不变。"
 }
